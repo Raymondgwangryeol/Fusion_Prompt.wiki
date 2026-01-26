@@ -6,9 +6,9 @@
 
 <p align="center">
 <img width="454" height="350" alt="화면 캡처 2026-01-26 202238" src="https://github.com/user-attachments/assets/18d5677b-4d51-4877-ac98-5ccbe5cfc2be" />   
+</p>
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18373401.svg)](https://doi.org/10.5281/zenodo.18373401)
-</p>
 
 
 ## 소개
@@ -17,7 +17,7 @@ Fusing Prompt는 Dense Video Captioning(DVC)에서 발생하는 파편화된 정
 
 ## 바로 가기
 🏠 [Home](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Home)   
-🧾 [Fusion Prompt](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Fusion-Prompt)
+🧾 [Fusion Prompt](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Fusion-Prompt)    
 💡 [Methodology](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Methodology)
 
 
