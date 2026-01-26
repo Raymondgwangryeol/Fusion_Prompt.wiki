@@ -14,8 +14,8 @@ Fusing Prompt는 Dense Video Captioning(DVC)에서 발생하는 파편화된 정
 
 
 ## 목차
-[🏠 home](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Home)
-[💡 Methodology](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Methodology)
+🏠 [Home](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Home)   
+💡 [Methodology](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Methodology)
 
 
 _버전: Ver.1_
