@@ -13,6 +13,10 @@
 Fusing Prompt는 Dense Video Captioning(DVC)에서 발생하는 파편화된 정보를 하나의 흐름으로 엮어내기 위해 설계된 독창적인 프롬프트 방법론입니다. 본 리포지토리는 해당 로직의 설계 원리와 구현 명세를 공식적으로 기록하기 위해 제작되었습니다.
 
 
+## 목차
+[🏠 home](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Home)
+[💡 Methodology](https://github.com/Raymondgwangryeol/Fusion_Prompt/wiki/Methodology)
+
 
 _버전: Ver.1_
 _수정: 2026.01.26_
