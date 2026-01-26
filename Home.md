@@ -5,7 +5,9 @@
 >**핵심 가치:** DVC 파이프라인 단순화 및 문장 간 논리적 일관성 확보
 
 <p align="center">
-<img width="454" height="350" alt="화면 캡처 2026-01-26 202238" src="https://github.com/user-attachments/assets/18d5677b-4d51-4877-ac98-5ccbe5cfc2be" />
+<img width="454" height="350" alt="화면 캡처 2026-01-26 202238" src="https://github.com/user-attachments/assets/18d5677b-4d51-4877-ac98-5ccbe5cfc2be" />   
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18373401.svg)](https://doi.org/10.5281/zenodo.18373401)
 </p>
 
 
