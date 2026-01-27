@@ -11,7 +11,7 @@
 </p>
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18373401.svg)](https://doi.org/10.5281/zenodo.18373401)
-
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## ⚠️ 저작권 고지
 본 방법론은 2026년 1월 26일에 최초로 공개된 독창적인 연구 결과물입니다. 본 연구를 사용하거나 발전시킬 경우 반드시 적절한 인용을 해주시기 바랍니다.
