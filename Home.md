@@ -1,4 +1,4 @@
-> # 🫧 Fusing Prompt:
+> # 🫧 Fusion Prompt:
 > _**비디오 캡셔닝의 일관성 혁신을 위한 프롬프트 공학**_
 >
 > **설계자:** 박나영 (Nayoung Park) / 독립 연구자    
