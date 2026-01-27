@@ -712,7 +712,7 @@ fusing-prompt/
          for Coherent Descriptions},
   author={Park, Nayoung},
   year={2026},
-  doi={10.5281/zenodo.XXXXX},
+  doi={[10.5281/zenodo.18373401]},
   note={First released January 26, 2026}
 }
 ```
