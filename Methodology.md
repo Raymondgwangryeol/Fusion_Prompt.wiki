@@ -562,7 +562,6 @@ Example 3: [Irrelevant detail case]
 Original Segment Caption: <input_seg>
 Clip Captions: <input_clips>
 
-Generate rewritten caption (1 sentence, 20-25 words):
 ```
 
 **추론 과정 (CoT)**:
@@ -608,7 +607,7 @@ Step 5: 스타일 검증
 ### 실행 환경
 ```markdown
 **Hardware**
-- GPU: RTX 5090
+- GPU: L40S
 - Framework: PyTorch 2.7.1
 - CUDA: 12.8
 
