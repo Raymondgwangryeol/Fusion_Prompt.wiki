@@ -25,7 +25,7 @@
 
 ### 정의
 
-**Fusing Prompt (FP)**는 여러 중간 설명을 단일 coherent prompt로 명시적으로 통합하는 구조화된 프롬프팅 방법입니다.
+**Fusing Prompt (FP)** 는 여러 중간 설명을 단일 coherent prompt로 명시적으로 통합하는 구조화된 프롬프팅 방법입니다.
 ```
 입력: 원본 세그먼트 캡션 + 클립 캡션 리스트
       ↓
