@@ -594,16 +594,6 @@ Step 5: 스타일 검증
 "Add cloves to a pot with water and ginger."
 ```
 
-### 성능 비교
-
-| Pipeline Stage | CIDEr | METEOR | 설명 |
-|----------------|-------|--------|------|
-| **Baseline** (Stage 1만) | 71.84 | 12.80 | HiCM2 원본 출력 |
-| **+ Trimming** (Stage 1-2) | 72.3 | 12.9 | +0.6% (미미한 개선) |
-| **+ Naive Fusion** (Stage 1-3) | 27.9 | 8.6 | -61% (성능 하락!) |
-| **+ FP (Context Engineering)** | **73.12** | **13.27** | **+1.8%** (안정적 개선) |
-| **FP (최적화)** | **43.91** | **9.62** | 152 videos만으로 경쟁력 확보 |
-
 ### 실행 환경
 ```markdown
 **Hardware**
